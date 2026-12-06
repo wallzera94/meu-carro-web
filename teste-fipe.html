@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><pre id="o">rodando…</pre><script>
+const o=document.getElementById('o'), urls=['https://parallelum.com.br/fipe/api/v1/carros/marcas','https://fipe.parallelum.com.br/api/v2/cars/brands','https://veiculos.fipe.org.br/api/veiculos/ConsultarTabelaDeReferencia'];
+(async()=>{let t='';for(const u of urls){try{const r=await fetch(u);const x=await r.text();t+=u+' -> OK '+r.status+' '+x.slice(0,80)+'\n'}catch(e){t+=u+' -> ERRO '+e+'\n'}}o.textContent=t})();
+</script>
